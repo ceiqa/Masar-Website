@@ -152,6 +152,11 @@ const BLOG_CATEGORIES = {
 };
 const POSTS = [
   {
+    cat: 'admissions', date: '2026-12-19', minutes: 5,
+    ar: { url: '/blog/mansoura-professional-mba', title: 'الماجستير المهني في إدارة الأعمال (MBA) بجامعة المنصورة: المقررات والساعات وخطوات التقديم', excerpt: 'التخصصات الثمانية، والمقررات وساعاتها المعتمدة، وخطوات التقديم والمستندات، من لائحة كلية التجارة بجامعة المنصورة.' },
+    en: { url: '/en/blog/mansoura-professional-mba', title: 'Professional MBA at Mansoura University: Courses, Credit Hours and How to Apply', excerpt: 'Eight specializations, the courses and credit hours, and how to apply, from the Faculty of Commerce at Mansoura University.' }
+  },
+  {
     cat: 'admissions', date: '2026-11-10', minutes: 6,
     ar: { url: '/blog/saudi-masters-phd-egypt', title: 'الماجستير والدكتوراه في مصر للطالب السعودي: الخطوات الرسمية', excerpt: 'دليل من المصادر الرسمية: كيف تتحقق من اعتراف البرنامج في السعودية، وتعادل شهادتك، وتقدم على الماجستير أو الدكتوراه في مصر.' },
     en: { url: '/en/blog/saudi-masters-phd-egypt', title: "Master's & PhD in Egypt for Saudi Students: The Official Steps", excerpt: "An official-sources guide: check Saudi recognition, get your degree equated and apply for a Master's or PhD in Egypt." }
