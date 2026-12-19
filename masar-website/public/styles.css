@@ -47,6 +47,8 @@ button{font:inherit;color:inherit}
   filter:saturate(calc(1 - var(--scroll)*.35)) blur(calc(var(--scroll)*3px));
   will-change:transform;
 }
+/* Blog posts: blur the hero photo so its signage isn't readable behind the article */
+.post-page .photo{filter:blur(18px) saturate(.7);transform:scale(1.12)}
 .shade{
   position:absolute;inset:0;
   background:
