@@ -153,8 +153,8 @@ const BLOG_CATEGORIES = {
 const POSTS = [
   {
     cat: 'admissions', date: '2026-12-19', minutes: 5,
-    ar: { url: '/blog/mansoura-professional-mba', title: 'الماجستير المهني في إدارة الأعمال (MBA) بجامعة المنصورة: المقررات والساعات وخطوات التقديم', excerpt: 'التخصصات الثمانية، والمقررات وساعاتها المعتمدة، وخطوات التقديم والمستندات، من لائحة كلية التجارة بجامعة المنصورة.' },
-    en: { url: '/en/blog/mansoura-professional-mba', title: 'Professional MBA at Mansoura University: Courses, Credit Hours and How to Apply', excerpt: 'Eight specializations, the courses and credit hours, and how to apply, from the Faculty of Commerce at Mansoura University.' }
+    ar: { url: '/blog/mansoura-professional-mba', title: 'ماجستير إدارة الأعمال المهني (MBA) بجامعة المنصورة للوافدين: المواد والساعات وخطوات التقديم', excerpt: 'التخصصات الثمانية، والمقررات وساعاتها المعتمدة، وخطوات التقديم والمستندات، من لائحة كلية التجارة بجامعة المنصورة.' },
+    en: { url: '/en/blog/mansoura-professional-mba', title: 'Professional MBA at Mansoura University for International Students: Courses, Credit Hours and How to Apply', excerpt: 'Eight specializations, the courses and credit hours, and how to apply, from the Faculty of Commerce at Mansoura University.' }
   },
   {
     cat: 'admissions', date: '2026-11-10', minutes: 6,
